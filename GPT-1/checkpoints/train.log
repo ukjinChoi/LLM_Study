@@ -1,0 +1,37 @@
+device=mps  params=26.3M  train tokens=5,974,620  총 학습 토큰=10.2M (약 1.7 epoch)
+랜덤 예측일 때 loss = ln(vocab) = 10.61
+
+[step     0] train 10.695  val 10.706  (ppl 44606)  (saved)  8s
+  sample: it was a dark and stormy night fidget golem golem golem golem throttle throttle throttle throttle voodoo tippy tippy tippy tippy tippy swears swears swears hen hen hen hen hen hen hen hen hen hen hen hen plaque plaque plaque plaque plaque plaque plaque plaque plaque plaque
+step     0  loss 10.683  lr 3.00e-06step    50  loss 8.059  lr 1.53e-04step   100  loss 6.262  lr 3.03e-04step   150  loss 6.044  lr 4.53e-04step   200  loss 5.803  lr 6.00e-04
+[step   250] train 5.388  val 5.630  (ppl 279)  (saved)  708s
+  sample: it was a dark and stormy night , the first , or or being made them on the house , the last night i s , i have a place in the night was at it was the morning . i might be , and a
+step   250  loss 5.542  lr 5.99e-04step   300  loss 5.272  lr 5.97e-04step   350  loss 5.017  lr 5.94e-04step   400  loss 5.140  lr 5.89e-04step   450  loss 5.140  lr 5.83e-04
+[step   500] train 5.009  val 5.363  (ppl 213)  (saved)  1029s
+  sample: it was a dark and stormy night , and it was a time he had a long of the time , and i could have found one of something that was brought my life he could be said to me from it , said mr .
+step   500  loss 5.206  lr 5.75e-04step   550  loss 5.007  lr 5.66e-04step   600  loss 4.958  lr 5.56e-04step   650  loss 4.745  lr 5.45e-04step   700  loss 4.906  lr 5.33e-04
+[step   750] train 4.783  val 5.147  (ppl 172)  (saved)  1383s
+  sample: it was a dark and stormy night of the same air of the man was a child , an eye of the village , and was a moment .  /  ah !  /  the men have you know , said prince vasili ,
+step   750  loss 4.728  lr 5.19e-04step   800  loss 4.578  lr 5.05e-04step   850  loss 4.581  lr 4.89e-04step   900  loss 4.836  lr 4.73e-04step   950  loss 4.612  lr 4.56e-04
+[step  1000] train 4.537  val 4.960  (ppl 143)  (saved)  1763s
+  sample: it was a dark and stormy night , and yet that they had never taken them a week . the next day there was so much to see , and the last day when they were going to leave him out of the house , and ,
+step  1000  loss 4.655  lr 4.38e-04step  1050  loss 4.358  lr 4.20e-04step  1100  loss 4.574  lr 4.00e-04step  1150  loss 4.213  lr 3.81e-04step  1200  loss 4.472  lr 3.61e-04
+[step  1250] train 4.412  val 4.902  (ppl 135)  (saved)  2161s
+  sample: it was a dark and stormy night . his face were his features ; he had a very white figure , and a little of his eyes were all his hair , and his eyes were mingled with his tears , and his voice opened , but
+step  1250  loss 4.422  lr 3.41e-04step  1300  loss 4.313  lr 3.20e-04step  1350  loss 4.563  lr 3.00e-04step  1400  loss 4.617  lr 2.80e-04step  1450  loss 4.358  lr 2.59e-04
+[step  1500] train 4.253  val 4.829  (ppl 125)  (saved)  2662s
+  sample: it was a dark and stormy night . the same of the dark , i could have been in the first time . when i got an hour before , the sound of the wind came up , i could see it was in the moonlight ,
+step  1500  loss 4.316  lr 2.39e-04step  1550  loss 4.530  lr 2.19e-04step  1600  loss 4.358  lr 2.00e-04step  1650  loss 3.981  lr 1.80e-04step  1700  loss 4.456  lr 1.62e-04
+[step  1750] train 4.187  val 4.777  (ppl 119)  (saved)  3051s
+  sample: it was a dark and stormy night .  /  they were waiting , at the end of them , and they talked much in the course of their eyes . their work was left in the room : the doctor stopped in the same quiet tone .
+step  1750  loss 4.379  lr 1.44e-04step  1800  loss 4.117  lr 1.27e-04step  1850  loss 4.175  lr 1.11e-04step  1900  loss 4.270  lr 9.52e-05step  1950  loss 4.339  lr 8.07e-05
+[step  2000] train 4.163  val 4.712  (ppl 111)  (saved)  3457s
+  sample: it was a dark and stormy night . i should never come out of this night . but it is the only place for me that i am a very comfortable hour , but no one can see it . i am in a town - going
+step  2000  loss 4.137  lr 6.73e-05step  2050  loss 4.002  lr 5.49e-05step  2100  loss 4.164  lr 4.37e-05step  2150  loss 4.028  lr 3.36e-05step  2200  loss 4.347  lr 2.48e-05
+[step  2250] train 4.184  val 4.699  (ppl 110)  (saved)  3854s
+  sample: it was a dark and stormy night , or the dark night of his wife was broken .  /  it was a terrible day which seemed to him that the sun was very small and terrible .  /  the sun came to the streets , all
+step  2250  loss 4.357  lr 1.73e-05step  2300  loss 4.067  lr 1.11e-05step  2350  loss 4.250  lr 6.27e-06step  2400  loss 4.065  lr 2.79e-06step  2450  loss 4.153  lr 6.99e-07
+[step  2500] train 4.189  val 4.757  (ppl 116)  4232s
+  sample: it was a dark and stormy night , and when you had been alone , you had a dream of it ?  /  no , i could not tell you who the idea of the matter !  /  why , you did not
+
+완료: best val loss 4.699 -> /Users/ukjinchoi/GIT/LLM_Study/GPT-1/checkpoints/gpt1_books.pt

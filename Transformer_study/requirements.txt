@@ -1,0 +1,11 @@
+# 핵심
+torch==2.15.0
+numpy==2.5.4
+# 사전학습 가중치(opus-mt-ko-en) 다운로드 & 토크나이저 (translate.py)
+requests==2.34.2
+sentencepiece==0.2.3
+# translate.py --eval (BLEU / chrF)
+sacrebleu==2.6.0
+# 시각화 / 노트북
+matplotlib==3.11.2
+jupyter==1.1.1

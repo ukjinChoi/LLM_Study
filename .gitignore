@@ -1,0 +1,13 @@
+# 가상환경 / 캐시
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+
+# 내려받거나 학습으로 생기는 큰 파일 (스크립트로 다시 만들 수 있음)
+*.pt
+*.bin
+*.safetensors
+*.part
+GPT-1/data/
+Transformer_study/opus_mt_ko_en/

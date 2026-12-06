@@ -1,0 +1,11 @@
+# 핵심
+torch==2.15.0
+numpy==2.5.5
+# 학습/시각화 보조
+tqdm==4.70.1
+matplotlib==3.11.2
+requests==2.34.2
+# 토크나이저 & 사전학습 GPT-1(openai-community/openai-gpt) 가중치 비교용
+transformers==5.26.0
+tokenizers==0.23.3
+safetensors==0.8.0
